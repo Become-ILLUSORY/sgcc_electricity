@@ -354,7 +354,7 @@ class DataFetcher:
         # 持久 profile：养瑞数/TDID/TDC_itoken，跨轮复用身份
         profile = browser_session.profile_dir()
         chrome_options.add_argument(f"--user-data-dir={profile}")
-        chrome_options.page_load_strategy = "eager"
+        chrome_options.page_load_strategy = "none"
         if browser_ua:
             chrome_options.add_argument(f"user-agent={browser_ua}")
         chrome_options.add_argument(f"--force-device-scale-factor={browser_device_scale_factor}")
